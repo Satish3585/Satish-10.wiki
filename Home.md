@@ -43,3 +43,4 @@ docker build -t flask-app . -->build the application (convert to image)
 docker run -p 5000:5000 flask-app --> run in port 5000
 
 
+

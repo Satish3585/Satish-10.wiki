@@ -43,6 +43,7 @@ docker build -t flask-app . -->build the application (convert to image)
 docker run -p 5000:5000 flask-app --> run in port 5000
 
 **# Day 3**
+
 SSH commands on cmd
 
 ssh --> to check the ssh present in computer
@@ -57,4 +58,6 @@ git --> version control system is a tool that helps to track changes in code.
 
 GitHub --> website that allows develops to store and mange their code using git.
 
+inurl --> click
+insite
 

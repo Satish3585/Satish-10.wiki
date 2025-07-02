@@ -49,4 +49,12 @@ ssh --> to check the ssh present in computer
 ssh-key1 --> Name of the ssh file
 leave the Password
 ssh -i sshkey1 ip172-18-0-26-d1ibu8a91nsg009ivgq0@direct.labs.play-with-docker.com --> to take the docker in command front
+ 
+_**Git and GitHub**_
+
+git --> version control system is a tool that helps to track changes in code.
+    --> Git is a version control system.
+
+GitHub --> website that allows develops to store and mange their code using git.
+
 

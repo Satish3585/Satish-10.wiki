@@ -42,5 +42,11 @@ if __name__ == "__main__":
 docker build -t flask-app . -->build the application (convert to image)
 docker run -p 5000:5000 flask-app --> run in port 5000
 
+**# Day 3**
+SSH commands on cmd
 
+ssh --> to check the ssh present in computer
+ssh-key1 --> Name of the ssh file
+leave the Password
+ssh -i sshkey1 ip172-18-0-26-d1ibu8a91nsg009ivgq0@direct.labs.play-with-docker.com --> to take the docker in command front
 

@@ -221,6 +221,15 @@ play with Docker swan (Connecting one node to another using command fromt and IP
 4) Copy the Swan command prompted!
 5) Copy paste the swan command new instances
  to copy the swan command take in cmd and link with command with ssh .
+ssh-keygen
+sshkey1 --> name of the file in ssh
+like the password
+copy the IP address
+
+docker container run -d --name nginx-1 -p 80:80 nginx
+docker container ls
+docker swarm init --advertise-addr=192.168.0.23 (last two number enter owner IP number)
+
 6) docker node ls 
 
 _**# Day 4**_

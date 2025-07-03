@@ -214,6 +214,15 @@ C:\Users\admin\Satish>git push -u origin master
 remote: Permission to Satish3585/Satish.git denied to Swagatpawar.
 fatal: unable to access 'https://github.com/Satish3585/Satish.git/': The requested URL returned error: 403
 
+play with Docker swan (Connecting one node to another using command fromt and IP address to link the another notes)
+1) docker container run -d --name nginx-1 -p 80:80 nginx
+2) docker container ls
+3) docker swarm init --advertise-addr=192.168.0.23
+4) Copy the Swan command prompted!
+5) Copy paste the swan command new instances
+ to copy the swan command take in cmd and link with command with ssh .
+6) docker node ls 
+
 _**# Day 4**_
 
 Virtualization --> It is the process of creating virtual instances of computing resource , such as operating system, serves, or storage on a single physical hardware system using a hypervisor.

@@ -1,5 +1,7 @@
 Welcome to the Satish-10 wiki!
 
+                                                             _**# DevOps Certificate Course**_
+
 # Day 2
 **Docker** --> Docker is an operating system for containers
 
@@ -211,3 +213,12 @@ C:\Users\admin\Satish>git branch -M master
 C:\Users\admin\Satish>git push -u origin master
 remote: Permission to Satish3585/Satish.git denied to Swagatpawar.
 fatal: unable to access 'https://github.com/Satish3585/Satish.git/': The requested URL returned error: 403
+
+_**# Day 4**_
+
+Virtualization --> It is the process of creating virtual instances of computing resource , such as operating system, serves, or storage on a single physical hardware system using a hypervisor.
+
+Container --> It is a lightweight portable and isolated environment that run a piece of software and all its dependencies. Unlike virtual machine, container share the host OS kernel, making them faster and more resource-efficient.
+
+hypervisor --> It is a software layer that enable the creation and management of virtual machine by allocating physical resource to each VM.` 
+

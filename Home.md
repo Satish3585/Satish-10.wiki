@@ -244,7 +244,8 @@ hypervisor --> It is a software layer that enable the creation and management of
 
  https://kubernetes.io/releases/download/
  https://community.chocolatey.org/courses/installation/installing?method=installing-chocolatey
- Go to docker hub & login 
+
+Go to docker hub & login 
 
 docker pull hello-world
 docker images
@@ -255,6 +256,6 @@ Search "busybox" in Docker Hub
 docker pull busybox:1.32.0
 docker images 
 docker run busybox:latest
-https://www.freelancer.in/
- docker pull elmsln/haxcms
+
+docker pull elmsln/haxcms
 docker run -p 80:80 elmsln/haxcms

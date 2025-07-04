@@ -259,3 +259,71 @@ docker run busybox:latest
 
 docker pull elmsln/haxcms
 docker run -p 80:80 elmsln/haxcms
+
+[2:33 pm, 4/7/2025] Satish Raju Yadav: docker network create --driver overlayer vote 
+
+docker network ls
+
+docker node ls
+
+docker service create --network vote --name voteapp --replicas 6 -p 8080:80 docker/example-voting-app-vote
+
+
+docker service ls 
+
+docker service ps voteapp 
+
+
+Loginto Ngrok 
+
+docker run --name supergrok -d jpetazzo/supergrok 
+
+docker logs supergrok
+
+docker run --net host -ti jpetazzo/ngrok https 10.0.3.5:8000
+
+
+docker service create --name redis --network vote redis 
+
+docker service ls 
+
+
+docker run --net host -ti jpetazzo/ngrok https 10.0.3.3:8000
+
+Node 2* last ngrok
+cat <<EOF > ngrok.yml
+authtoken: YOUR_NGROK_AUTHTOKEN
+tunnels:
+  myapp:
+    proto: http
+    addr: 192.168.0.67:8000
+EOF
+
+Updated Code
+Day 4 After creating Swarm:
+
+docker network create --driver overlay vote 
+
+docker network ls
+
+docker node ls
+
+docker service create --network vote --name voteapp --replicas 6 -p 8080:80 docker/example-voting-app-vote
+
+
+docker service ls 
+
+docker service ps voteapp 
+
+
+
+docker run --name supergrok -d jpetazzo/supergrok 
+
+
+docker logs supergrok
+
+
+
+docker service create --name redis --network vote redis 
+
+docker service ls

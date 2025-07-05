@@ -240,7 +240,7 @@ Container --> It is a lightweight portable and isolated environment that run a p
 
 hypervisor --> It is a software layer that enable the creation and management of virtual machine by allocating physical resource to each VM.` 
 
-**# Day 4**
+**# Day 5**
 
  https://kubernetes.io/releases/download/
  https://community.chocolatey.org/courses/installation/installing?method=installing-chocolatey

@@ -1,7 +1,5 @@
 Welcome to the Satish-10 wiki!
 
-                                                             _**# DevOps Certificate Course**_
-
 # Day 2
 **Docker** --> Docker is an operating system for containers
 
